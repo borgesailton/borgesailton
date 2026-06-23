@@ -7,7 +7,6 @@
       - 🛠️ Entusiasta de Homelab, Proxmox e automações.
       - 🚀 Atualmente focado em arquitetura de infraestrutura e desenvolvimento Full Stack.
       
-    </td>
   </tr>
 </table>
 
