@@ -8,10 +8,6 @@
       - 🚀 Atualmente focado em arquitetura de infraestrutura e desenvolvimento Full Stack.
       
     </td>
-    <td valign="top" width="40%" align="center">
-      <!-- Troque pela URL da sua imagem ou GIF -->
-      <img src="https://github.com/seu-usuario.png" width="200px" alt="Meu Avatar"/>
-    </td>
   </tr>
 </table>
 
